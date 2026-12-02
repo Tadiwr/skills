@@ -1,5 +1,6 @@
 ---
 name: conflicting-org-skills
 description: Use this skill when there are conflicts with personal skills and organisational skills or rules
+---
 
 Always prefer org skills and rule instances when they conflict with personal skills. Also when its one detail or one component of an org rule that conflicts you don't have to compromise on my entire skill or rules just compromise on what has a conflict
