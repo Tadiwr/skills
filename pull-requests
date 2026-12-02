@@ -1,0 +1,20 @@
+---
+name: pull-requests
+description: Use this skill when creating a pull request on GitHub.
+---
+
+## 1. Naming a pull request
+Prefix the branch/PR name with the change type: `feat/` for a new feature, `release/` for a release PR, or `patch/` for a fix to an existing feature.
+
+## 2. Pull request description
+- **Intro**: one or two sentences on the main purpose of the change, so the reviewer knows what to expect before reading further.
+- **Screenshots**: add them when the change is visual or hard to follow from code alone (UI changes, emulator output, API responses) so the reviewer can see it directly.
+- **Other changes**: call out anything in the diff that isn't the main change (e.g. refactoring a helper you touched along the way), so the reviewer isn't surprised by it.
+- **Tests added**: list them, e.g. `unit test: <what it covers>`.
+- **How to test**: the exact steps a reviewer needs to verify the change themselves.
+
+Keep it short — a long PR description makes reviewing harder, not easier. A great PR description makes review fast.
+
+## 3. Responding to review comments
+- Be humble, but don't be afraid to push back (respectfully) when a comment is out of scope or over-engineered — explain your reasoning rather than silently complying.
+- Fix what you agree needs fixing, and reply to the reviewer noting what you changed for each comment.
