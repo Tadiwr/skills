@@ -14,7 +14,7 @@ Follow this workflow for all code changes to ensure minimal diffs, high test cov
 
 ## 2. Test-Driven Development (TDD)
 * **Design tests first:** Before writing implementation code, define how you will verify success (unit, integration, or end-to-end tests).
-* **Follow testing standards:** Refer to the `Athstat/automated-test` skill for test structure, mocking conventions, and best practices.
+* **Follow testing standards:** Refer to the `testing` skills in this repo for test structure, mocking conventions, and best practices.
 * **Write failing tests:** Implement the test cases first and verify they fail for the expected reason.
 
 ## 3. Implement Cleanly
