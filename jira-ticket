@@ -13,6 +13,7 @@ Use this workflow when asked to find, pick up, investigate, or implement a Jira 
 - If asked to choose work, search Jira for relevant, open tickets and show a short list of plausible candidates, including each ticket’s key, summary, status, and assignee when available. Don’t choose arbitrarily.
 - If the Jira account identity, team, project, or search scope is unclear, ask before narrowing the results in a way that could hide relevant work.
 - Don’t change the assignee or claim ownership unless asked.
+- always use a worktree
 
 ## 2. Understand the request
 
